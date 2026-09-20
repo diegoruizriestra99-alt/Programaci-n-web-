@@ -1,0 +1,20 @@
+{
+  "name": "real-oviedo-vip",
+  "version": "1.0.0",
+  "description": "Sitio web institucional del Real Oviedo con experiencias VIP y asistente IA",
+  "main": "server-simple.js",
+  "scripts": {
+    "start": "node server-simple.js",
+    "dev": "node server-simple.js",
+    "setup-env": "node setup-env.js"
+  },
+  "keywords": [
+    "real-oviedo",
+    "vip",
+    "hospitality",
+    "gemini-ai",
+    "football"
+  ],
+  "author": "Real Oviedo S.A.D.",
+  "license": "PROPIETARY"
+}

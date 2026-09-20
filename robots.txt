@@ -1,0 +1,25 @@
+# Robots.txt para Real Oviedo Hospitality & Carlos Tartiere VIP
+# Configuración de seguridad y SEO
+
+# Disallow crawling de archivos de configuración y entorno
+User-agent: *
+Disallow: /.env
+Disallow: /.env.example
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /.devin/
+Disallow: /js/config.js
+Disallow: /*.env*
+Disallow: /*.git*
+
+# Permitir crawling del contenido principal
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Sitemaps oficiales
+Sitemap: https://hospitality.realoviedo.es/sitemap.xml
+
+# Crawl-delay para no sobrecargar el servidor
+Crawl-delay: 1

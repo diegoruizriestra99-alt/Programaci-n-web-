@@ -1,0 +1,25 @@
+# Variables de entorno y archivos sensibles
+.env
+.env.local
+.env.*.local
+
+# Archivos de configuración local
+config.local.js
+secrets.js
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Dependencias node
+node_modules/
+package-lock.json
+yarn.lock
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos generados
+config.local.js
